@@ -1,0 +1,1718 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="R2 Football Games - مزاد برو ماكس، الملعب الخماسي، Deal or No Deal، الروبوت والغرف الأونلاين">
+  <title>R2 Football Games</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- =========================================================
+       R2 APP
+       ========================================================= -->
+
+  <div id="app">
+
+    <!-- =======================================================
+         TOP NAVBAR
+         ======================================================= -->
+
+    <header class="topbar">
+
+      <div class="topbar-right">
+
+        <button
+          id="friendsBtn"
+          class="nav-btn"
+          type="button"
+          data-action="friends"
+        >
+          👥 الأصدقاء
+        </button>
+
+        <button
+          id="inboxBtn"
+          class="nav-btn"
+          type="button"
+          data-action="inbox"
+        >
+          ✉️ البريد الوارد
+          <span id="inboxBadge" class="badge hidden">0</span>
+        </button>
+
+      </div>
+
+      <div class="brand">
+
+        <div class="brand-mark">
+          <span>R</span>
+          <strong>2</strong>
+        </div>
+
+        <div class="brand-text">
+          <h1>R2</h1>
+          <span>FOOTBALL GAMES</span>
+        </div>
+
+      </div>
+
+      <div class="topbar-left">
+
+        <button
+          id="eventsBtn"
+          class="nav-btn"
+          type="button"
+          data-action="events"
+        >
+          🏆 الأحداث
+        </button>
+
+        <button
+          id="settingsBtn"
+          class="nav-btn icon-btn"
+          type="button"
+          data-action="settings"
+          aria-label="الإعدادات"
+        >
+          ⚙️
+        </button>
+
+      </div>
+
+    </header>
+
+
+    <!-- =======================================================
+         MAIN CONTENT
+         ======================================================= -->
+
+    <main id="mainContent">
+
+      <!-- =====================================================
+           HOME PAGE
+           ===================================================== -->
+
+      <section id="homePage" class="page active">
+
+        <div class="hero">
+
+          <div class="hero-glow hero-glow-one"></div>
+          <div class="hero-glow hero-glow-two"></div>
+
+          <div class="hero-content">
+
+            <div class="hero-logo">
+              <div class="hero-r2">
+                <span>R</span>
+                <strong>2</strong>
+              </div>
+            </div>
+
+            <div class="hero-copy">
+
+              <div class="eyebrow">
+                ⚽ THE ULTIMATE FOOTBALL CHALLENGE
+              </div>
+
+              <h2>
+                العبها بطريقتك...
+                <span>واكتب تاريخ فريقك</span>
+              </h2>
+
+              <p>
+                مزاد، منافسة، قرارات، كرات ذهبية،
+                لاعبين أساطير وحاليين، وروبوت ذكي.
+                كل مباراة لها قصة مختلفة.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- ===================================================
+             PLAYER NAMES
+             =================================================== -->
+
+        <section class="player-setup card">
+
+          <div class="section-title">
+            <div>
+              <span class="mini-label">PLAYER SETUP</span>
+              <h3>مين هيلعب؟</h3>
+            </div>
+
+            <span class="title-icon">👤⚽</span>
+          </div>
+
+
+          <div class="name-grid">
+
+            <div class="field-group">
+
+              <label for="playerOneName">
+                اسم اللاعب الأول
+              </label>
+
+              <input
+                id="playerOneName"
+                type="text"
+                maxlength="20"
+                placeholder="اكتب اسمك..."
+                autocomplete="off"
+              >
+
+            </div>
+
+
+            <div class="field-group">
+
+              <label for="playerTwoName">
+                اسم اللاعب الثاني
+              </label>
+
+              <input
+                id="playerTwoName"
+                type="text"
+                maxlength="20"
+                placeholder="اسم صاحبك..."
+                autocomplete="off"
+              >
+
+            </div>
+
+          </div>
+
+
+          <div class="setup-note">
+            💡 لو هتلعب ضد الروبوت، اكتب اسمك فقط واختر الروبوت من اللعبة.
+          </div>
+
+        </section>
+
+
+        <!-- ===================================================
+             GAME MODES
+             =================================================== -->
+
+        <section class="games-section">
+
+          <div class="section-title main-section-title">
+
+            <div>
+              <span class="mini-label">CHOOSE YOUR BATTLE</span>
+              <h3>اختار اللعبة</h3>
+            </div>
+
+            <span class="title-icon">🔥</span>
+
+          </div>
+
+
+          <div class="games-grid">
+
+
+            <!-- PRO MAX AUCTION -->
+            <article
+              class="game-card game-card-pro"
+              data-game="promax"
+            >
+
+              <div class="game-card-top">
+
+                <div class="game-icon">
+                  🔨
+                </div>
+
+                <span class="game-number">
+                  01
+                </span>
+
+              </div>
+
+              <div class="game-card-content">
+
+                <span class="game-tag">
+                  11 PLAYERS
+                </span>
+
+                <h4>
+                  مزاد برو ماكس
+                </h4>
+
+                <p>
+                  ابنِ تشكيلتك من 11 لاعبًا،
+                  من الحارس حتى رأس الحربة.
+                </p>
+
+                <div class="formation-mini">
+                  GK · LB · CB · CB · RB · CM · CM · CAM · RW · LW · ST
+                </div>
+
+              </div>
+
+              <button
+                class="game-play-btn"
+                type="button"
+                data-game-start="promax"
+              >
+                ابدأ المزاد
+                <span>←</span>
+              </button>
+
+            </article>
+
+
+            <!-- FIVE A SIDE -->
+            <article
+              class="game-card game-card-five"
+              data-game="five"
+            >
+
+              <div class="game-card-top">
+
+                <div class="game-icon">
+                  🏟️
+                </div>
+
+                <span class="game-number">
+                  02
+                </span>
+
+              </div>
+
+              <div class="game-card-content">
+
+                <span class="game-tag">
+                  5 A SIDE
+                </span>
+
+                <h4>
+                  الملعب الخماسي
+                </h4>
+
+                <p>
+                  خمس لاعبين فقط، قرارات أسرع
+                  ومنافسة أقوى.
+                </p>
+
+                <div class="formation-mini">
+                  GK · DEF · CM · CAM · ST
+                </div>
+
+              </div>
+
+              <button
+                class="game-play-btn"
+                type="button"
+                data-game-start="five"
+              >
+                ابدأ اللعبة
+                <span>←</span>
+              </button>
+
+            </article>
+
+
+            <!-- DEAL OR NO DEAL -->
+            <article
+              class="game-card game-card-deal"
+              data-game="deal"
+            >
+
+              <div class="game-card-top">
+
+                <div class="game-icon">
+                  📦
+                </div>
+
+                <span class="game-number">
+                  03
+                </span>
+
+              </div>
+
+              <div class="game-card-content">
+
+                <span class="game-tag">
+                  DEAL OR NO DEAL
+                </span>
+
+                <h4>
+                  DEAL OR NO DEAL
+                </h4>
+
+                <p>
+                  اختار بوكساتك، افتح لاعبين،
+                  وشوف مين جمع الفريق الأقوى.
+                </p>
+
+                <div class="formation-mini">
+                  GK · DEF · CM · CAM · ATT
+                </div>
+
+              </div>
+
+              <button
+                class="game-play-btn"
+                type="button"
+                data-game-start="deal"
+              >
+                ابدأ التحدي
+                <span>←</span>
+              </button>
+
+            </article>
+
+          </div>
+
+        </section>
+
+
+        <!-- ===================================================
+             OTHER MODES
+             =================================================== -->
+
+        <section class="extra-modes">
+
+          <div class="section-title">
+
+            <div>
+              <span class="mini-label">MORE MODES</span>
+              <h3>طرق اللعب</h3>
+            </div>
+
+            <span class="title-icon">🎮</span>
+
+          </div>
+
+
+          <div class="mode-grid">
+
+            <button
+              class="mode-tile"
+              type="button"
+              data-action="robot"
+            >
+
+              <span class="mode-icon">🤖</span>
+
+              <div>
+                <strong>روبوت ذكي</strong>
+                <small>
+                  العب ضد الذكاء الاصطناعي
+                </small>
+              </div>
+
+              <span class="mode-arrow">←</span>
+
+            </button>
+
+
+            <button
+              class="mode-tile"
+              type="button"
+              data-action="room"
+            >
+
+              <span class="mode-icon">🌐</span>
+
+              <div>
+                <strong>غرفة أونلاين</strong>
+                <small>
+                  العب مع صاحبك بكود من 6 رموز
+                </small>
+              </div>
+
+              <span class="mode-arrow">←</span>
+
+            </button>
+
+
+            <button
+              class="mode-tile"
+              type="button"
+              data-action="explain"
+            >
+
+              <span class="mode-icon">📖</span>
+
+              <div>
+                <strong>شرح الموقع</strong>
+                <small>
+                  اعرف كل أسرار R2
+                </small>
+              </div>
+
+              <span class="mode-arrow">←</span>
+
+            </button>
+
+
+            <button
+              class="mode-tile"
+              type="button"
+              data-action="players"
+            >
+
+              <span class="mode-icon">🃏</span>
+
+              <div>
+                <strong>مكتبة اللاعبين</strong>
+                <small>
+                  كل اللاعبين والأوفرات
+                </small>
+              </div>
+
+              <span class="mode-arrow">←</span>
+
+            </button>
+
+          </div>
+
+        </section>
+
+
+        <!-- ===================================================
+             LAST MATCH
+             =================================================== -->
+
+        <section
+          id="lastMatchSection"
+          class="last-match-section hidden"
+        >
+
+          <div class="section-title">
+
+            <div>
+              <span class="mini-label">
+                LAST MATCH
+              </span>
+
+              <h3>
+                آخر مباراة
+              </h3>
+            </div>
+
+            <span class="title-icon">📊</span>
+
+          </div>
+
+          <div id="lastMatchCard"></div>
+
+        </section>
+
+      </section>
+
+
+      <!-- =====================================================
+           FRIENDS PAGE
+           ===================================================== -->
+
+      <section
+        id="friendsPage"
+        class="page"
+      >
+
+        <div class="page-header">
+
+          <button
+            class="back-btn"
+            type="button"
+            data-action="home"
+          >
+            → الرئيسية
+          </button>
+
+          <div>
+            <span class="mini-label">SOCIAL</span>
+            <h2>الأصدقاء</h2>
+          </div>
+
+          <span class="page-header-icon">
+            👥
+          </span>
+
+        </div>
+
+
+        <div class="friends-layout">
+
+          <div class="card my-id-card">
+
+            <div class="card-heading">
+
+              <span class="card-icon">
+                🪪
+              </span>
+
+              <div>
+                <h3>المعرف الخاص بي</h3>
+                <p>
+                  ابعت الـ ID لصاحبك عشان يضيفك.
+                </p>
+              </div>
+
+            </div>
+
+            <div
+              id="myFriendId"
+              class="friend-id"
+            >
+              R2-0000000000000000
+            </div>
+
+            <button
+              id="copyFriendId"
+              class="primary-btn"
+              type="button"
+            >
+              📋 نسخ المعرف
+            </button>
+
+          </div>
+
+
+          <div class="card add-friend-card">
+
+            <div class="card-heading">
+
+              <span class="card-icon">
+                ➕
+              </span>
+
+              <div>
+                <h3>إضافة صديق</h3>
+                <p>
+                  اكتب معرف صاحبك وأرسل طلب صداقة.
+                </p>
+              </div>
+
+            </div>
+
+            <div class="friend-input-row">
+
+              <input
+                id="friendIdInput"
+                type="text"
+                maxlength="19"
+                placeholder="اكتب ID صاحبك..."
+                autocomplete="off"
+              >
+
+              <button
+                id="sendFriendRequest"
+                class="primary-btn"
+                type="button"
+              >
+                إرسال طلب صداقة
+              </button>
+
+            </div>
+
+          </div>
+
+
+          <div class="card friends-list-card">
+
+            <div class="card-heading">
+
+              <span class="card-icon">
+                ⭐
+              </span>
+
+              <div>
+                <h3>قائمة الأصدقاء</h3>
+                <p>
+                  أصحابك اللي قبلوا طلبات الصداقة.
+                </p>
+              </div>
+
+            </div>
+
+            <div id="friendsList">
+              <div class="empty-state">
+                <span>👥</span>
+                <p>لسه مفيش أصدقاء.</p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- =====================================================
+           INBOX PAGE
+           ===================================================== -->
+
+      <section
+        id="inboxPage"
+        class="page"
+      >
+
+        <div class="page-header">
+
+          <button
+            class="back-btn"
+            type="button"
+            data-action="home"
+          >
+            → الرئيسية
+          </button>
+
+          <div>
+            <span class="mini-label">MESSAGES</span>
+            <h2>البريد الوارد</h2>
+          </div>
+
+          <span class="page-header-icon">
+            ✉️
+          </span>
+
+        </div>
+
+
+        <div class="card inbox-card">
+
+          <div id="inboxList">
+
+            <div class="empty-state">
+
+              <span>📭</span>
+
+              <h3>
+                البريد فاضي
+              </h3>
+
+              <p>
+                لما يوصلك طلب صداقة هيظهر هنا.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- =====================================================
+           EVENTS PAGE
+           ===================================================== -->
+
+      <section
+        id="eventsPage"
+        class="page"
+      >
+
+        <div class="page-header">
+
+          <button
+            class="back-btn"
+            type="button"
+            data-action="home"
+          >
+            → الرئيسية
+          </button>
+
+          <div>
+            <span class="mini-label">
+              EVENTS
+            </span>
+
+            <h2>
+              الأحداث
+            </h2>
+          </div>
+
+          <span class="page-header-icon">
+            🏆
+          </span>
+
+        </div>
+
+
+        <div class="event-banner">
+
+          <div class="event-banner-content">
+
+            <span class="event-country">
+              🇪🇸 SPAIN
+            </span>
+
+            <h2>
+              حدث الدوري الإسباني
+            </h2>
+
+            <p>
+              عروض خاصة خارج المزاد.
+              كل أسبوع له لاعبين مختلفين.
+            </p>
+
+          </div>
+
+          <div class="event-ball">
+            ⚽
+          </div>
+
+        </div>
+
+
+        <div class="weeks-grid">
+
+          <button
+            class="week-card active"
+            type="button"
+            data-week="1"
+          >
+
+            <span class="week-number">
+              01
+            </span>
+
+            <div>
+              <strong>
+                الأسبوع 1
+              </strong>
+
+              <small>
+                فعال الآن
+              </small>
+            </div>
+
+            <span class="week-status active">
+              متاح
+            </span>
+
+          </button>
+
+
+          <button
+            class="week-card locked"
+            type="button"
+            data-week="2"
+          >
+
+            <span class="week-number">
+              02
+            </span>
+
+            <div>
+              <strong>
+                الأسبوع 2
+              </strong>
+
+              <small>
+                قريبًا
+              </small>
+            </div>
+
+            <span class="week-status">
+              🔒
+            </span>
+
+          </button>
+
+
+          <button
+            class="week-card locked"
+            type="button"
+            data-week="3"
+          >
+
+            <span class="week-number">
+              03
+            </span>
+
+            <div>
+              <strong>
+                الأسبوع 3
+              </strong>
+
+              <small>
+                قريبًا
+              </small>
+            </div>
+
+            <span class="week-status">
+              🔒
+            </span>
+
+          </button>
+
+
+          <button
+            class="week-card locked"
+            type="button"
+            data-week="4"
+          >
+
+            <span class="week-number">
+              04
+            </span>
+
+            <div>
+              <strong>
+                الأسبوع 4
+              </strong>
+
+              <small>
+                قريبًا
+              </small>
+            </div>
+
+            <span class="week-status">
+              🔒
+            </span>
+
+          </button>
+
+        </div>
+
+
+        <div
+          id="eventPlayers"
+          class="event-players-section"
+        ></div>
+
+      </section>
+
+
+      <!-- =====================================================
+           SETTINGS PAGE
+           ===================================================== -->
+
+      <section
+        id="settingsPage"
+        class="page"
+      >
+
+        <div class="page-header">
+
+          <button
+            class="back-btn"
+            type="button"
+            data-action="home"
+          >
+            → الرئيسية
+          </button>
+
+          <div>
+            <span class="mini-label">
+              SETTINGS
+            </span>
+
+            <h2>
+              الإعدادات
+            </h2>
+          </div>
+
+          <span class="page-header-icon">
+            ⚙️
+          </span>
+
+        </div>
+
+
+        <div class="settings-grid">
+
+
+          <div class="card setting-card">
+
+            <div class="setting-icon">
+              🔊
+            </div>
+
+            <div class="setting-content">
+
+              <h3>
+                صوت الموقع
+              </h3>
+
+              <p>
+                شغل أو اقفل أصوات الأزرار والأحداث.
+              </p>
+
+            </div>
+
+            <label class="switch">
+
+              <input
+                id="soundToggle"
+                type="checkbox"
+                checked
+              >
+
+              <span class="slider"></span>
+
+            </label>
+
+          </div>
+
+
+          <div class="card setting-card">
+
+            <div class="setting-icon">
+              🔉
+            </div>
+
+            <div class="setting-content">
+
+              <h3>
+                مستوى الصوت
+              </h3>
+
+              <p>
+                تحكم في قوة الصوت.
+              </p>
+
+            </div>
+
+            <input
+              id="volumeSlider"
+              class="range-slider"
+              type="range"
+              min="0"
+              max="100"
+              value="22"
+            >
+
+          </div>
+
+
+          <div class="card setting-card difficulty-card">
+
+            <div class="setting-icon">
+              🤖
+            </div>
+
+            <div class="setting-content">
+
+              <h3>
+                صعوبة الروبوت
+              </h3>
+
+              <p>
+                كلما زادت الصعوبة أصبح الروبوت أذكى.
+              </p>
+
+            </div>
+
+            <select id="difficultySelect">
+
+              <option value="beginner">
+                مبتدئ
+              </option>
+
+              <option value="amateur">
+                هاوي
+              </option>
+
+              <option value="semi-pro">
+                نصف محترف
+              </option>
+
+              <option value="pro">
+                محترف
+              </option>
+
+              <option value="world-class">
+                عالمي
+              </option>
+
+              <option value="legendary">
+                أسطوري
+              </option>
+
+            </select>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- =====================================================
+           EXPLAIN PAGE
+           ===================================================== -->
+
+      <section
+        id="explainPage"
+        class="page"
+      >
+
+        <div class="page-header">
+
+          <button
+            class="back-btn"
+            type="button"
+            data-action="home"
+          >
+            → الرئيسية
+          </button>
+
+          <div>
+            <span class="mini-label">
+              R2 GUIDE
+            </span>
+
+            <h2>
+              شرح الموقع
+            </h2>
+          </div>
+
+          <span class="page-header-icon">
+            📖
+          </span>
+
+        </div>
+
+
+        <div class="card poem-card">
+
+          <div class="poem-title">
+            ⚽ قصيدة R2 ⚽
+          </div>
+
+          <div class="poem">
+
+            <p>
+              في R2 تدخل الملعب وانتَ أمير،
+              تختار فريقك وتبني المصير.
+            </p>
+
+            <p>
+              مزاد برو ماكس يا بطل يا خطير،
+              أحدعشر لاعب من الحارس للأخير.
+            </p>
+
+            <p>
+              حارس ودفاع ووسطين كبار،
+              كام وجناحين ورأس حربة نار.
+            </p>
+
+            <p>
+              والملعب الخماسي سريع وشرس،
+              خمس لاعيبة وكل قرار له درس.
+            </p>
+
+            <p>
+              وفي ديل أور نو ديل البوكسات تدور،
+              تفتح اتنين وتشوف مين فيهم ينور.
+            </p>
+
+            <p>
+              لاعب قديم ولا نجم جديد،
+              المهم فريقك يكون حديد.
+            </p>
+
+            <p>
+              وبعد المزاد الكابتن تختار،
+              وبعدها النتيجة تبدأ تظهر وتثار.
+            </p>
+
+            <p>
+              أهداف ودقايق وصانع أهداف،
+              ورجل المباراة ياخد الأضواء.
+            </p>
+
+            <p>
+              ولو صاحبك بعيد ومش جنبك مكان،
+              غرفة أونلاين تجمعكم في ثواني زمان.
+            </p>
+
+            <p>
+              كود من ستة أرقام وحروف،
+              تدخلوا الغرفة وتبدأ الحروف.
+            </p>
+
+            <p>
+              أصدقاء وبريد وأحداث كمان،
+              والدوري الإسباني عامل مهرجان.
+            </p>
+
+            <p>
+              اختار صعوبة الروبوت من الإعدادات،
+              من مبتدئ لأسطوري بكل المستويات.
+            </p>
+
+            <p class="poem-final">
+              دي R2 يا صاحبي مش مجرد لعبة،
+              دي كرة ومزاد ومنافسة ومحبة! 🔥
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- =====================================================
+           PLAYERS PAGE
+           ===================================================== -->
+
+      <section
+        id="playersPage"
+        class="page"
+      >
+
+        <div class="page-header">
+
+          <button
+            class="back-btn"
+            type="button"
+            data-action="home"
+          >
+            → الرئيسية
+          </button>
+
+          <div>
+            <span class="mini-label">
+              PLAYER DATABASE
+            </span>
+
+            <h2>
+              مكتبة اللاعبين
+            </h2>
+          </div>
+
+          <span class="page-header-icon">
+            🃏
+          </span>
+
+        </div>
+
+
+        <div class="player-library-tools card">
+
+          <input
+            id="playerSearch"
+            type="search"
+            placeholder="🔎 ابحث عن لاعب..."
+            autocomplete="off"
+          >
+
+          <div
+            id="positionFilters"
+            class="position-filters"
+          >
+
+            <button
+              type="button"
+              class="filter-btn active"
+              data-position="ALL"
+            >
+              الكل
+            </button>
+
+            <button
+              type="button"
+              class="filter-btn"
+              data-position="GK"
+            >
+              GK
+            </button>
+
+            <button
+              type="button"
+              class="filter-btn"
+              data-position="DEF"
+            >
+              DEF
+            </button>
+
+            <button
+              type="button"
+              class="filter-btn"
+              data-position="CM"
+            >
+              CM
+            </button>
+
+            <button
+              type="button"
+              class="filter-btn"
+              data-position="CAM"
+            >
+              CAM
+            </button>
+
+            <button
+              type="button"
+              class="filter-btn"
+              data-position="RW"
+            >
+              RW
+            </button>
+
+            <button
+              type="button"
+              class="filter-btn"
+              data-position="LW"
+            >
+              LW
+            </button>
+
+            <button
+              type="button"
+              class="filter-btn"
+              data-position="ST"
+            >
+              ST
+            </button>
+
+          </div>
+
+        </div>
+
+
+        <div
+          id="playersLibraryGrid"
+          class="players-library-grid"
+        ></div>
+
+      </section>
+
+
+      <!-- =====================================================
+           ROOM PAGE
+           ===================================================== -->
+
+      <section
+        id="roomPage"
+        class="page"
+      >
+
+        <div class="page-header">
+
+          <button
+            class="back-btn"
+            type="button"
+            data-action="home"
+          >
+            → الرئيسية
+          </button>
+
+          <div>
+            <span class="mini-label">
+              ONLINE
+            </span>
+
+            <h2>
+              غرفة أونلاين
+            </h2>
+          </div>
+
+          <span class="page-header-icon">
+            🌐
+          </span>
+
+        </div>
+
+
+        <div class="room-layout">
+
+          <div class="card room-create">
+
+            <div class="room-big-icon">
+              🏠
+            </div>
+
+            <h3>
+              إنشاء غرفة
+            </h3>
+
+            <p>
+              اعمل غرفة وخد كود عشوائي
+              ابعته لصاحبك.
+            </p>
+
+            <button
+              id="createRoomBtn"
+              class="primary-btn big-btn"
+              type="button"
+            >
+              إنشاء غرفة
+            </button>
+
+          </div>
+
+
+          <div class="room-divider">
+            <span>أو</span>
+          </div>
+
+
+          <div class="card room-join">
+
+            <div class="room-big-icon">
+              🔑
+            </div>
+
+            <h3>
+              دخول غرفة
+            </h3>
+
+            <p>
+              اكتب كود الغرفة المكون من 6 رموز.
+            </p>
+
+            <input
+              id="roomCodeInput"
+              class="room-code-input"
+              type="text"
+              maxlength="6"
+              placeholder="A7K2P9"
+              autocomplete="off"
+            >
+
+            <button
+              id="joinRoomBtn"
+              class="primary-btn big-btn"
+              type="button"
+            >
+              دخول الغرفة
+            </button>
+
+          </div>
+
+        </div>
+
+
+        <div
+          id="roomStatus"
+          class="room-status hidden"
+        ></div>
+
+      </section>
+
+
+      <!-- =====================================================
+           ROBOT PAGE
+           ===================================================== -->
+
+      <section
+        id="robotPage"
+        class="page"
+      >
+
+        <div class="page-header">
+
+          <button
+            class="back-btn"
+            type="button"
+            data-action="home"
+          >
+            → الرئيسية
+          </button>
+
+          <div>
+            <span class="mini-label">
+              AI OPPONENT
+            </span>
+
+            <h2>
+              روبوت ذكي
+            </h2>
+          </div>
+
+          <span class="page-header-icon">
+            🤖
+          </span>
+
+        </div>
+
+
+        <div class="robot-hero card">
+
+          <div class="robot-avatar">
+            🤖
+          </div>
+
+          <div>
+
+            <span class="mini-label">
+              ARTIFICIAL INTELLIGENCE
+            </span>
+
+            <h3>
+              هل تقدر تهزم الروبوت؟
+            </h3>
+
+            <p>
+              اختار مستوى الصعوبة ثم اختر اللعبة.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="robot-difficulty-grid">
+
+          <button
+            type="button"
+            class="difficulty-tile"
+            data-difficulty="beginner"
+          >
+            <span>🟢</span>
+            <strong>مبتدئ</strong>
+            <small>للبداية</small>
+          </button>
+
+          <button
+            type="button"
+            class="difficulty-tile"
+            data-difficulty="amateur"
+          >
+            <span>🔵</span>
+            <strong>هاوي</strong>
+            <small>تحدي خفيف</small>
+          </button>
+
+          <button
+            type="button"
+            class="difficulty-tile"
+            data-difficulty="semi-pro"
+          >
+            <span>🟡</span>
+            <strong>نصف محترف</strong>
+            <small>أصعب شوية</small>
+          </button>
+
+          <button
+            type="button"
+            class="difficulty-tile"
+            data-difficulty="pro"
+          >
+            <span>🟠</span>
+            <strong>محترف</strong>
+            <small>خليك مركز</small>
+          </button>
+
+          <button
+            type="button"
+            class="difficulty-tile"
+            data-difficulty="world-class"
+          >
+            <span>🔴</span>
+            <strong>عالمي</strong>
+            <small>مستوى عالي</small>
+          </button>
+
+          <button
+            type="button"
+            class="difficulty-tile"
+            data-difficulty="legendary"
+          >
+            <span>🟣</span>
+            <strong>أسطوري</strong>
+            <small>للمحترفين فقط</small>
+          </button>
+
+        </div>
+
+
+        <div class="robot-games">
+
+          <button
+            class="robot-game-btn"
+            type="button"
+            data-robot-game="promax"
+          >
+            🔨 مزاد برو ماكس
+          </button>
+
+          <button
+            class="robot-game-btn"
+            type="button"
+            data-robot-game="five"
+          >
+            🏟️ الملعب الخماسي
+          </button>
+
+          <button
+            class="robot-game-btn"
+            type="button"
+            data-robot-game="deal"
+          >
+            📦 DEAL OR NO DEAL
+          </button>
+
+        </div>
+
+      </section>
+
+
+      <!-- =====================================================
+           GAME PAGE
+           ===================================================== -->
+
+      <section
+        id="gamePage"
+        class="page game-page"
+      >
+
+        <div class="game-header">
+
+          <button
+            class="back-btn"
+            type="button"
+            data-action="home"
+          >
+            → الرئيسية
+          </button>
+
+          <div
+            id="gameTitle"
+            class="game-title"
+          >
+            R2 GAME
+          </div>
+
+          <div
+            id="gameBudget"
+            class="game-budget"
+          >
+            💰 0M
+          </div>
+
+        </div>
+
+
+        <div
+          id="gameContent"
+          class="game-content"
+        ></div>
+
+      </section>
+
+    </main>
+
+
+    <!-- =======================================================
+         GLOBAL MODAL
+         ======================================================= -->
+
+    <div
+      id="modal"
+      class="modal"
+      aria-hidden="true"
+    >
+
+      <div
+        class="modal-overlay"
+        data-modal-close
+      ></div>
+
+      <div
+        class="modal-box"
+        role="dialog"
+        aria-modal="true"
+      >
+
+        <button
+          id="modalClose"
+          class="modal-close"
+          type="button"
+          aria-label="إغلاق"
+          data-modal-close
+        >
+          ×
+        </button>
+
+        <div
+          id="modalBody"
+          class="modal-body"
+        ></div>
+
+      </div>
+
+    </div>
+
+
+    <!-- =======================================================
+         TOAST CONTAINER
+         ======================================================= -->
+
+    <div
+      id="toastContainer"
+      class="toast-container"
+      aria-live="polite"
+    ></div>
+
+
+    <!-- =======================================================
+         LOADING
+         ======================================================= -->
+
+    <div
+      id="loadingScreen"
+      class="loading-screen hidden"
+    >
+
+      <div class="loading-logo">
+        R<span>2</span>
+      </div>
+
+      <div class="loading-spinner"></div>
+
+      <p>
+        جاري تجهيز المباراة...
+      </p>
+
+    </div>
+
+
+    <!-- =======================================================
+         FOOTER
+         ======================================================= -->
+
+    <footer class="site-footer">
+
+      <div class="footer-brand">
+        <span>R2</span>
+        FOOTBALL GAMES
+      </div>
+
+      <p>
+        ⚽ العب · زايد · اختار · اكسب
+      </p>
+
+      <span class="footer-version">
+        R2 v2.0
+      </span>
+
+    </footer>
+
+  </div>
+
+
+  <!-- =========================================================
+       JAVASCRIPT FILES
+       مهم: الترتيب ده لا تغيّره
+       ========================================================= -->
+
+  <script src="data.js"></script>
+  <script src="sound.js"></script>
+  <script src="app.js"></script>
+
+</body>
+          </html>
